@@ -112,6 +112,56 @@ export function ProjectSchematicCard({
   projectId: string;
   title: string;
 }) {
+  if (projectId.includes('facemorph')) {
+    // Fractured portrait grid — shared edges, motion vs stillness
+    return (
+      <div className="relative w-full h-44 bg-[#10141A] flex items-center justify-center p-4 border-b border-stone-800/80 overflow-hidden">
+        <svg viewBox="0 0 320 160" className="w-full h-full" fill="none" aria-hidden="true">
+          {/* Portrait frame */}
+          <rect x="28" y="22" width="150" height="116" rx="3" stroke="#4A7C7D" strokeWidth="1.3" fill="#141A20" />
+          <text x="36" y="36" fill="#4A7C7D" fontSize="6.5" fontFamily="monospace" fontWeight="bold">
+            REAL PHOTO / WEBGL
+          </text>
+
+          {/* Fractured grid cells (offset to suggest motion) */}
+          <rect x="40" y="44" width="42" height="36" stroke="#22D3EE" strokeWidth="1.1" fill="#152028" />
+          <rect x="86" y="40" width="38" height="40" stroke="#D99B38" strokeWidth="1.1" fill="#1A1814" transform="rotate(-4 105 60)" />
+          <rect x="128" y="46" width="36" height="34" stroke="#22D3EE" strokeWidth="1.1" fill="#152028" />
+          <rect x="44" y="84" width="40" height="38" stroke="#C4B062" strokeWidth="1.1" fill="#181512" />
+          <rect x="88" y="88" width="44" height="34" stroke="#22D3EE" strokeWidth="1.1" fill="#152028" transform="rotate(3 110 105)" />
+          <rect x="136" y="84" width="32" height="40" stroke="#D99B38" strokeWidth="1.1" fill="#1A1814" />
+
+          {/* Shared-edge hints */}
+          <line x1="82" y1="44" x2="82" y2="122" stroke="#EDE8DC" strokeOpacity="0.15" strokeDasharray="2 2" />
+          <line x1="40" y1="82" x2="168" y2="82" stroke="#EDE8DC" strokeOpacity="0.15" strokeDasharray="2 2" />
+
+          {/* Motion → Stillness pipeline */}
+          <path d="M 186 70 L 214 70" stroke="#D99B38" strokeWidth="1.2" strokeDasharray="3 2" />
+          <polygon points="212,66 220,70 212,74" fill="#D99B38" />
+
+          <rect x="222" y="28" width="78" height="104" rx="3" stroke="#22D3EE" strokeWidth="1.2" fill="#12181E" />
+          <text x="230" y="46" fill="#22D3EE" fontSize="6.5" fontFamily="monospace" fontWeight="bold">
+            INVARIANT
+          </text>
+          <line x1="230" y1="52" x2="290" y2="52" stroke="#22D3EE" strokeOpacity="0.35" />
+          <text x="230" y="68" fill="#EDE8DC" fontSize="6" fontFamily="monospace">
+            1 PORTRAIT
+          </text>
+          <text x="230" y="82" fill="#EDE8DC" fontSize="6" fontFamily="monospace">
+            SHARED EDGES
+          </text>
+          <text x="230" y="96" fill="#D99B38" fontSize="6" fontFamily="monospace">
+            MOVE = ABSTRACT
+          </text>
+          <text x="230" y="110" fill="#38A169" fontSize="6" fontFamily="monospace">
+            STILL = RESTORE
+          </text>
+          <circle cx="286" cy="108" r="3.5" fill="#38A169" />
+        </svg>
+      </div>
+    );
+  }
+
   if (projectId.includes('skateboard-scotland')) {
     // Telemetry schematic: quarter-pipe + deck — matches other portfolio cards
     return (
