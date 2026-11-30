@@ -112,6 +112,63 @@ export function ProjectSchematicCard({
   projectId: string;
   title: string;
 }) {
+  if (projectId.includes('haggisgotchi')) {
+    // Egg → weather-aware care → kirkyard send-off
+    return (
+      <div className="relative w-full h-44 bg-[#141210] flex items-center justify-center p-4 border-b border-stone-800/80 overflow-hidden">
+        <svg viewBox="0 0 320 160" className="w-full h-full" fill="none" aria-hidden="true">
+          {/* Egg / hatch */}
+          <ellipse cx="58" cy="88" rx="28" ry="36" stroke="#D99B38" strokeWidth="1.4" fill="#1C1814" />
+          <path d="M 42 78 Q 58 62 74 78" stroke="#C4B062" strokeWidth="1" fill="none" />
+          <text x="36" y="40" fill="#D99B38" fontSize="6.5" fontFamily="monospace" fontWeight="bold">
+            EGG / PWA
+          </text>
+          <text x="36" y="52" fill="#EDE8DC" fontSize="6" fontFamily="monospace">
+            HOME DEVICE
+          </text>
+
+          <path d="M 92 88 L 118 88" stroke="#C4B062" strokeWidth="1.2" strokeDasharray="3 2" />
+          <polygon points="116,84 124,88 116,92" fill="#C4B062" />
+
+          {/* Weather + care meters */}
+          <rect x="128" y="30" width="88" height="100" rx="3" stroke="#4A7C7D" strokeWidth="1.2" fill="#131B1D" />
+          <text x="136" y="48" fill="#4A7C7D" fontSize="6.5" fontFamily="monospace" fontWeight="bold">
+            CARE ENGINE
+          </text>
+          <line x1="136" y1="54" x2="204" y2="54" stroke="#4A7C7D" strokeOpacity="0.35" />
+          <text x="136" y="70" fill="#60A5FA" fontSize="6" fontFamily="monospace">
+            WEATHER ×3/DAY
+          </text>
+          <text x="136" y="84" fill="#EDE8DC" fontSize="6" fontFamily="monospace">
+            HAAR / DREICH
+          </text>
+          <text x="136" y="98" fill="#D99B38" fontSize="6" fontFamily="monospace">
+            DIARY + PHOTO
+          </text>
+          <text x="136" y="112" fill="#38A169" fontSize="6" fontFamily="monospace">
+            ~6 WEEK LIFE
+          </text>
+
+          <path d="M 222 88 L 242 88" stroke="#D99B38" strokeWidth="1.2" />
+          <polygon points="240,84 248,88 240,92" fill="#D99B38" />
+
+          {/* Kirkyard stone */}
+          <rect x="252" y="48" width="48" height="72" rx="4" stroke="#C85A32" strokeWidth="1.2" fill="#1A1412" />
+          <text x="258" y="68" fill="#C85A32" fontSize="6" fontFamily="monospace" fontWeight="bold">
+            KIRKYARD
+          </text>
+          <text x="258" y="86" fill="#EDE8DC" fontSize="6" fontFamily="monospace">
+            EPITAPH
+          </text>
+          <text x="258" y="102" fill="#C4B062" fontSize="6" fontFamily="monospace">
+            SEND-OFF
+          </text>
+          <circle cx="286" cy="100" r="3" fill="#38A169" />
+        </svg>
+      </div>
+    );
+  }
+
   if (projectId.includes('facemorph')) {
     // Fractured portrait grid — shared edges, motion vs stillness
     return (
