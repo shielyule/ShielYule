@@ -57,6 +57,38 @@ export const PERSONAL_INFO = {
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: 'facemorph',
+    title: 'Facemorph',
+    category: 'creative',
+    subtitle: 'TouchDesigner-Style Portrait Grid — WebGL, No Generative Pixels',
+    period: '2026',
+    status: 'Live',
+    liveUrl: 'https://facemorph.uk/facemorph',
+    description:
+      'Interactive portrait mechanic: a TouchDesigner-inspired grid that fractures a real photograph into shifting rectangles on movement and snaps shared edges back together when still. Built from scratch in under eight hours with AI agents after an earlier hand-built attempt stalled on plumbing. Deliberately the opposite of a generative face filter — no diffusion inventing pixels, only CPU arithmetic and WebGL stretching a real photo along shared edges until stillness earns the face back together. Lesson from the sprint: agents accelerate execution, so you must refuse wrong geometry faster; write the invariant before the variation (one portrait, shared edges, cell-owned slices, movement abstracts, stillness restores); keep human judgment where the picture is.',
+    architecture: [
+      'WebGL portrait grid with shared-edge topology — each cell owns its image slice',
+      'Motion abstracts the face into shifting rectangles; stillness restores the coherent portrait',
+      'Four distinct mathematical fracture / restore variations on the same invariant',
+      'Ordinary CPU arithmetic + WebGL — no diffusion models inventing pixels',
+      'Weekend rebuild (~8 hours) with AI agents after a stalled hand-built TouchDesigner-inspired attempt years earlier',
+    ],
+    governance: [
+      'Invariant-first: one portrait, shared edges, cell-owned slices — agents rejected when they broke the rule',
+      'Anti-deepfake stance by design: prove a face with geometry on a real photo, not generative synthesis',
+      'Human visual QA on the picture (wrong warps, flying features, grey suit blocks) before accepting agent output',
+    ],
+    technologies: [
+      'WebGL',
+      'JavaScript',
+      'CPU Geometry',
+      'Interactive Graphics',
+      'AI Pair-Programming',
+      'Cloudflare',
+    ],
+    badgeColor: 'border-cyan-500/40 text-cyan-300',
+  },
+  {
     id: 'tribunal-ally',
     title: 'Tribunal Ally & Employee Ally',
     category: 'ai-products',
@@ -436,38 +468,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
       'GDPR / Data Officer',
     ],
     badgeColor: 'border-amber-600/40 text-amber-300',
-  },
-  {
-    id: 'facemorph',
-    title: 'Facemorph',
-    category: 'creative',
-    subtitle: 'TouchDesigner-Style Portrait Grid — WebGL, No Generative Pixels',
-    period: '2026',
-    status: 'Live',
-    liveUrl: 'https://facemorph.uk/facemorph',
-    description:
-      'Interactive portrait mechanic: a TouchDesigner-inspired grid that fractures a real photograph into shifting rectangles on movement and snaps shared edges back together when still. Built from scratch in under eight hours with AI agents after an earlier hand-built attempt stalled on plumbing. Deliberately the opposite of a generative face filter — no diffusion inventing pixels, only CPU arithmetic and WebGL stretching a real photo along shared edges until stillness earns the face back together. Lesson from the sprint: agents accelerate execution, so you must refuse wrong geometry faster; write the invariant before the variation (one portrait, shared edges, cell-owned slices, movement abstracts, stillness restores); keep human judgment where the picture is.',
-    architecture: [
-      'WebGL portrait grid with shared-edge topology — each cell owns its image slice',
-      'Motion abstracts the face into shifting rectangles; stillness restores the coherent portrait',
-      'Four distinct mathematical fracture / restore variations on the same invariant',
-      'Ordinary CPU arithmetic + WebGL — no diffusion models inventing pixels',
-      'Weekend rebuild (~8 hours) with AI agents after a stalled hand-built TouchDesigner-inspired attempt years earlier',
-    ],
-    governance: [
-      'Invariant-first: one portrait, shared edges, cell-owned slices — agents rejected when they broke the rule',
-      'Anti-deepfake stance by design: prove a face with geometry on a real photo, not generative synthesis',
-      'Human visual QA on the picture (wrong warps, flying features, grey suit blocks) before accepting agent output',
-    ],
-    technologies: [
-      'WebGL',
-      'JavaScript',
-      'CPU Geometry',
-      'Interactive Graphics',
-      'AI Pair-Programming',
-      'Cloudflare',
-    ],
-    badgeColor: 'border-cyan-500/40 text-cyan-300',
   },
   {
     id: 'mystic-tarot',
