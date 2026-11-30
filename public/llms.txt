@@ -26,6 +26,7 @@ Hiring managers and programme leads who need someone to take Microsoft Copilot S
 - GridRecord — AI-assisted energy operations / reporting
 - Countermark, ComplaintPath, UNDO, Truce — additional governed / agentic prototypes
 - Facemorph — WebGL portrait grid that fractures a real photo on motion and restores on stillness (no generative pixels): https://facemorph.uk/facemorph
+- Haggisgotchi — Scottish weather-aware virtual pet PWA (care engine, Photo Treat, AI diary with fallbacks): https://haggisgotchi.com/
 
 Portfolio detail: https://shielyule.uk/#portfolio
 
