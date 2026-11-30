@@ -25,6 +25,7 @@ Hiring managers and programme leads who need someone to take Microsoft Copilot S
 - GhostMerchant — buyer-side PayPal escrow control plane for autonomous agents
 - GridRecord — AI-assisted energy operations / reporting
 - Countermark, ComplaintPath, UNDO, Truce — additional governed / agentic prototypes
+- Facemorph — WebGL portrait grid that fractures a real photo on motion and restores on stillness (no generative pixels): https://facemorph.uk/facemorph
 
 Portfolio detail: https://shielyule.uk/#portfolio
 
